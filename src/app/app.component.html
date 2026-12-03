@@ -1,0 +1,7 @@
+<div class="app-shell" [attr.data-theme]="preferences.theme$ | async">
+  <app-header></app-header>
+  <main>
+    <router-outlet></router-outlet>
+  </main>
+  <app-footer></app-footer>
+</div>

@@ -1,0 +1,73 @@
+.navbar {
+  background: linear-gradient(115deg, #4034a6 0%, #7044c5 54%, #9b54b8 100%) !important;
+  min-height: 76px;
+  padding: 0.8rem max(1.25rem, calc((100vw - 1200px) / 2));
+}
+
+.navbar-brand {
+  align-items: center;
+  display: inline-flex;
+  gap: 0.65rem;
+  letter-spacing: -0.03em;
+}
+
+.brand-icon {
+  align-items: center;
+  background: #ffffff24;
+  border: 1px solid #ffffff35;
+  border-radius: 12px;
+  display: inline-flex;
+  height: 38px;
+  justify-content: center;
+  width: 38px;
+}
+
+.nav-link {
+  border-radius: 9px;
+  margin: 0 0.2rem;
+  padding: 0.6rem 0.8rem !important;
+}
+
+.nav-link.active,
+.nav-link:hover {
+  background: #ffffff1f;
+  color: #fff !important;
+}
+
+.preference-controls {
+  display: flex;
+  gap: 0.45rem;
+  margin-left: 0.65rem;
+}
+
+.preference-button {
+  align-items: center;
+  background: #ffffff1c;
+  border: 1px solid #ffffff50;
+  border-radius: 10px;
+  color: #fff;
+  display: inline-flex;
+  font: inherit;
+  font-size: 0.8rem;
+  font-weight: 700;
+  height: 38px;
+  justify-content: center;
+  min-width: 40px;
+  transition: background 160ms ease, transform 160ms ease;
+}
+
+.preference-button:hover {
+  background: #ffffff32;
+  transform: translateY(-1px);
+}
+
+.preference-button:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+}
+
+@media (max-width: 991.98px) {
+  .preference-controls {
+    margin: 0.6rem 0;
+  }
+}

@@ -1,0 +1,31 @@
+<nav class="navbar navbar-expand-lg navbar-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand fw-bold" routerLink="/home">
+      <span class="brand-icon"><i class="bi bi-lightbulb-fill"></i></span>
+      <span>Campus Ideas</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+      <div class="navbar-nav ms-auto align-items-lg-center">
+        <a class="nav-link" routerLink="/home" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">
+          <i class="bi bi-house-door me-1"></i>{{ preferences.language === 'fr' ? 'Accueil' : 'Home' }}
+        </a>
+        <a class="nav-link" routerLink="/suggestions" routerLinkActive="active">
+          <i class="bi bi-chat-left-text me-1"></i>{{ preferences.language === 'fr' ? 'Idées' : 'Ideas' }}
+        </a>
+        <div class="preference-controls">
+          <button class="preference-button language-button" type="button" (click)="preferences.toggleLanguage()"
+                  [attr.aria-label]="preferences.language === 'fr' ? 'Switch to English' : 'Passer en français'">
+            {{ preferences.language === 'fr' ? 'EN' : 'FR' }}
+          </button>
+          <button class="preference-button theme-button" type="button" (click)="preferences.toggleTheme()"
+                  [attr.aria-label]="preferences.theme === 'light' ? (preferences.language === 'fr' ? 'Activer le thème sombre' : 'Enable dark theme') : (preferences.language === 'fr' ? 'Activer le thème clair' : 'Enable light theme')">
+            <i [class]="preferences.theme === 'light' ? 'bi bi-moon-stars' : 'bi bi-sun'"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</nav>

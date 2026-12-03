@@ -1,0 +1,73 @@
+<section class="home-page">
+  <div class="home-container">
+    <div class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">
+          <span class="eyebrow-dot"></span>
+          {{ preferences.language === 'fr' ? 'L’innovation commence ici' : 'Where innovation begins' }}
+        </span>
+        <h1 *ngIf="preferences.language === 'fr'">Et si votre idée<br>changeait <span>le campus&nbsp;?</span></h1>
+        <h1 *ngIf="preferences.language === 'en'">What if your idea<br>changed <span>campus life?</span></h1>
+        <p *ngIf="preferences.language === 'fr'">
+          Une meilleure vie étudiante se construit ensemble. Partagez vos idées, soutenez celles des autres et faisons bouger les choses.
+        </p>
+        <p *ngIf="preferences.language === 'en'">
+          A better student experience starts with us. Share your ideas, support others and make a real difference together.
+        </p>
+        <div class="hero-actions">
+          <a class="primary-action" routerLink="/suggestions">
+            {{ preferences.language === 'fr' ? 'Découvrir les idées' : 'Explore ideas' }}
+            <i class="bi bi-arrow-right"></i>
+          </a>
+          <span class="action-note">
+            <i class="bi bi-chat-heart"></i>
+            {{ preferences.language === 'fr' ? 'Chaque voix compte' : 'Every voice matters' }}
+          </span>
+        </div>
+        <div class="community-proof">
+          <div class="avatar-stack" aria-hidden="true">
+            <span>É</span><span>M</span><span>A</span><span><i class="bi bi-plus"></i></span>
+          </div>
+          <span *ngIf="preferences.language === 'fr'"><strong>Ensemble</strong>, faisons grandir les idées</span>
+          <span *ngIf="preferences.language === 'en'"><strong>Together</strong>, let’s grow great ideas</span>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-glow"></div>
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="idea-card">
+          <div class="idea-card-top">
+            <span class="idea-icon"><i class="bi bi-lightbulb-fill"></i></span>
+            <span class="live-pill"><span></span>{{ preferences.language === 'fr' ? 'À l’étude' : 'In progress' }}</span>
+          </div>
+          <span class="idea-label">{{ preferences.language === 'fr' ? 'IDÉE DU CAMPUS' : 'CAMPUS IDEA' }}</span>
+          <h2>{{ preferences.language === 'fr' ? 'Un campus plus vert, ensemble.' : 'A greener campus, together.' }}</h2>
+          <div class="idea-card-bottom">
+            <span><i class="bi bi-heart-fill"></i> 128</span>
+            <span>{{ preferences.language === 'fr' ? 'par Lina M.' : 'by Lina M.' }}</span>
+          </div>
+        </div>
+        <div class="floating-note note-top"><i class="bi bi-stars"></i><span>{{ preferences.language === 'fr' ? 'Une idée peut tout changer' : 'One idea can change everything' }}</span></div>
+        <div class="floating-note note-bottom"><span class="mini-avatars">JD</span><span>+ 24 {{ preferences.language === 'fr' ? 'participants' : 'supporters' }}</span></div>
+        <span class="sparkle sparkle-one">✳</span>
+        <span class="sparkle sparkle-two">✦</span>
+      </div>
+    </div>
+
+    <div class="value-strip">
+      <div class="value-item">
+        <span class="value-icon purple"><i class="bi bi-megaphone"></i></span>
+        <span><strong>{{ preferences.language === 'fr' ? 'Exprimez-vous' : 'Speak up' }}</strong><small>{{ preferences.language === 'fr' ? 'Votre idée mérite d’être entendue' : 'Your idea deserves to be heard' }}</small></span>
+      </div>
+      <div class="value-item">
+        <span class="value-icon coral"><i class="bi bi-people"></i></span>
+        <span><strong>{{ preferences.language === 'fr' ? 'Faites équipe' : 'Find your people' }}</strong><small>{{ preferences.language === 'fr' ? 'Construisez avec la communauté' : 'Build with your community' }}</small></span>
+      </div>
+      <div class="value-item">
+        <span class="value-icon green"><i class="bi bi-rocket-takeoff"></i></span>
+        <span><strong>{{ preferences.language === 'fr' ? 'Passez à l’action' : 'Make it happen' }}</strong><small>{{ preferences.language === 'fr' ? 'Transformez les idées en projets' : 'Turn ideas into real projects' }}</small></span>
+      </div>
+    </div>
+  </div>
+</section>

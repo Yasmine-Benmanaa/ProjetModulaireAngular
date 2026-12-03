@@ -1,0 +1,94 @@
+<div class="container my-5">
+  <div class="mb-5">
+    <h2 class="mb-4 fw-bold">
+      <i class="bi bi-chat-left-text me-2 text-primary"></i>Liste des Suggestions
+    </h2>
+    <div class="input-group">
+      <span class="input-group-text bg-light border-0">
+        <i class="bi bi-search"></i>
+      </span>
+      <input 
+        type="text" 
+        [(ngModel)]="searchText" 
+        placeholder="Rechercher par titre ou catégorie..."
+        class="form-control border-start-0 bg-light"
+      />
+    </div>
+  </div>
+
+  <div class="row g-4">
+    <div class="col-lg-8">
+      <div *ngFor="let suggestion of getFilteredSuggestions()" class="card shadow-sm mb-3 border-0 suggestion-card">
+        <div class="card-header gradient-light">
+          <div class="d-flex justify-content-between align-items-start">
+            <div class="flex-grow-1">
+              <h5 class="mb-0 fw-bold">{{ suggestion.title }}</h5>
+            </div>
+            <span [ngClass]="getBadgeClass(suggestion.status)" class="badge ms-3 p-2">
+              <i class="bi bi-check-circle-fill me-1"></i>{{ getStatusLabel(suggestion.status) }}
+            </span>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="card-text text-secondary">{{ suggestion.description }}</p>
+          
+          <div class="row g-3 text-muted small">
+            <div class="col-md-4">
+              <i class="bi bi-tag me-2 text-primary"></i>
+              <strong>Catégorie:</strong> 
+              <span class="badge bg-light text-dark">{{ suggestion.category }}</span>
+            </div>
+            <div class="col-md-8">
+              <i class="bi bi-calendar-event me-2 text-primary"></i>
+              <strong>Date:</strong> {{ suggestion.date | date: 'dd/MM/yyyy' }}
+            </div>
+          </div>
+        </div>
+
+        <div class="card-footer bg-light border-top" *ngIf="suggestion.status === 'acceptee'">
+          <button class="btn btn-sm btn-outline-primary me-2" (click)="incrementLikes(suggestion)">
+            <i class="bi bi-heart me-1"></i>J'aime <span class="badge bg-primary ms-1">{{ suggestion.nbLikes }}</span>
+          </button>
+          <button class="btn btn-sm btn-outline-warning me-2" (click)="addToFavorites(suggestion)">
+            <i class="bi bi-star me-1"></i>Ajouter aux favoris
+          </button>
+          <button class="btn btn-sm btn-outline-info" (click)="viewDetails(suggestion.id)">
+            <i class="bi bi-arrow-right me-1"></i>Voir détails
+          </button>
+        </div>
+      </div>
+
+      <div class="alert alert-info alert-dismissible fade show" role="alert" *ngIf="getFilteredSuggestions().length === 0">
+        <i class="bi bi-info-circle me-2"></i>
+        <strong>Aucune suggestion</strong> ne correspond à votre recherche.
+        <button type="button" class="btn-close" title="Réinitialiser" (click)="searchText = ''"></button>
+      </div>
+    </div>
+
+    <div class="col-lg-4">
+      <div class="card shadow-lg border-0" *ngIf="favorites.length > 0">
+        <div class="card-header gradient-header text-white">
+          <h5 class="mb-0 text-white fw-bold">
+            <i class="bi bi-star-fill me-2"></i>Mes Favoris
+            <span class="badge bg-light text-primary">{{ favorites.length }}</span>
+          </h5>
+        </div>
+        <div class="list-group list-group-flush">
+          <a *ngFor="let fav of favorites" href="javascript:void(0)" (click)="viewDetails(fav.id)" class="list-group-item list-group-item-action p-3 d-flex justify-content-between align-items-start">
+            <div>
+              <h6 class="mb-1">{{ fav.title }}</h6>
+              <small class="text-muted">{{ fav.category }}</small>
+            </div>
+            <i class="bi bi-star-fill text-warning"></i>
+          </a>
+        </div>
+      </div>
+      <div class="alert alert-warning" role="alert" *ngIf="favorites.length === 0">
+        <i class="bi bi-star me-2"></i>
+        <strong>Aucun favori</strong><br>
+        <small>Ajoutez vos suggestions préférées à vos favoris !</small>
+      </div>
+    </div>
+  </div>
+</div>

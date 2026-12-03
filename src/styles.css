@@ -1,0 +1,56 @@
+@import "./app/core/home/home-page.css";
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.app-shell {
+  --page-bg: #f8f7fc;
+  --card-bg: #fff;
+  --card-border: #eeebf5;
+  --text-primary: #252239;
+  --text-muted: #777487;
+  --accent: #6747c7;
+  background: var(--page-bg);
+  color: var(--text-primary);
+  min-height: 100vh;
+  transition: background 180ms ease, color 180ms ease;
+}
+
+.app-shell[data-theme="dark"] {
+  --page-bg: #171622;
+  --card-bg: #22202f;
+  --card-border: #343144;
+  --text-primary: #f4f1ff;
+  --text-muted: #aaa6bb;
+  --accent: #b7a0ff;
+}
+
+.app-shell[data-theme="dark"] .home-page .idea-icon {
+  background: #38304e;
+  color: #c2adff;
+}
+
+.app-shell[data-theme="dark"] .home-page .live-pill {
+  background: #203b32;
+  color: #83d2a9;
+}
+
+.app-shell[data-theme="dark"] .home-page .value-icon.purple { background: #38304e; color: #c2adff; }
+.app-shell[data-theme="dark"] .home-page .value-icon.coral { background: #422e31; color: #f0a08e; }
+.app-shell[data-theme="dark"] .home-page .value-icon.green { background: #203b32; color: #83d2a9; }
+
+a:focus-visible {
+  outline: 3px solid #a68cf4;
+  outline-offset: 3px;
+}
