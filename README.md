@@ -1,27 +1,70 @@
-# ProjetModulaire
+# 🧩 ProjetModulaire
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 18.2.21.
+Application web développée avec **Angular 18**, construite sur une architecture modulaire. [Décris en une phrase ce que fait l'application : gestion de..., plateforme de..., etc.]
 
-## Development server
+## 🎯 Objectif
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+[Quel problème l'application résout-elle ? Pour quels utilisateurs ?]
 
-## Code scaffolding
+## ✨ Fonctionnalités
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+- [Authentification / gestion des utilisateurs]
+- [Fonctionnalité principale 1]
+- [Fonctionnalité principale 2]
+- Architecture modulaire (modules fonctionnels, lazy loading, composants réutilisables)
+- [Interface responsive]
 
-## Build
+## 🛠️ Technologies
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+| Catégorie | Outils |
+|---|---|
+| Framework | Angular 18.2 (Angular CLI 18.2.21) |
+| Langage | TypeScript |
+| Style | [CSS / SCSS / Angular Material / Bootstrap / Tailwind] |
+| Backend / API | [API REST, Firebase, Node.js, Spring Boot...] |
+| Tests | Karma, Jasmine |
 
-## Running unit tests
+## 📁 Structure du projet
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+```
+src/
+├── app/
+│   ├── core/        # Services globaux, guards, interceptors
+│   ├── shared/      # Composants, pipes et directives réutilisables
+│   ├── modules/     # Modules fonctionnels [à adapter]
+│   └── app.module.ts
+├── assets/
+└── environments/
+```
 
-## Running end-to-end tests
+## 🚀 Installation
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+### Prérequis
+- [Node.js](https://nodejs.org/) (version 18 ou supérieure)
+- Angular CLI
+  ```bash
+  npm install -g @angular/cli
+  ```
 
-## Further help
+### Lancer le projet
+```bash
+git clone https://github.com/Yasmine-Benmanaa/ProjetModulaireAngular.git
+cd ProjetModulaireAngular
+npm install
+ng serve
+```
+Ouvre ensuite `http://localhost:4200/`. L'application se recharge automatiquement à chaque modification.
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+## 📜 Commandes utiles
+
+| Commande | Description |
+|---|---|
+| `ng serve` | Lance le serveur de développement |
+| `ng build` | Compile le projet dans le dossier `dist/` |
+| `ng test` | Exécute les tests unitaires (Karma) |
+| `ng generate component nom` | Génère un composant (aussi : directive, pipe, service, guard, module...) |
+
+
+## 📄 Licence
+
+Ce projet est distribué sous licence MIT.
