@@ -1,18 +1,8 @@
 # 🧩 ProjetModulaire
 
-Application web développée avec **Angular 18**, construite sur une architecture modulaire. [Décris en une phrase ce que fait l'application : gestion de..., plateforme de..., etc.]
+Application web développée avec **Angular 18**, construite sur une architecture modulaire. 
 
-## 🎯 Objectif
 
-[Quel problème l'application résout-elle ? Pour quels utilisateurs ?]
-
-## ✨ Fonctionnalités
-
-- [Authentification / gestion des utilisateurs]
-- [Fonctionnalité principale 1]
-- [Fonctionnalité principale 2]
-- Architecture modulaire (modules fonctionnels, lazy loading, composants réutilisables)
-- [Interface responsive]
 
 ## 🛠️ Technologies
 
