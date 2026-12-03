@@ -11,8 +11,7 @@ Application web développée avec **Angular 18**, construite sur une architectur
 | Framework | Angular 18.2 (Angular CLI 18.2.21) |
 | Langage | TypeScript |
 | Style | [CSS / SCSS / Angular Material / Bootstrap / Tailwind] |
-| Backend / API | [API REST, Firebase, Node.js, Spring Boot...] |
-| Tests | Karma, Jasmine |
+
 
 ## 📁 Structure du projet
 
@@ -55,6 +54,3 @@ Ouvre ensuite `http://localhost:4200/`. L'application se recharge automatiquemen
 | `ng generate component nom` | Génère un composant (aussi : directive, pipe, service, guard, module...) |
 
 
-## 📄 Licence
-
-Ce projet est distribué sous licence MIT.
